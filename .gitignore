@@ -1,0 +1,5 @@
+/target
+/target_local
+/.kanban
+/.DS_Store
+/.cargo
